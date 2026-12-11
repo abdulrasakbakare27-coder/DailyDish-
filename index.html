@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BizPilot | Business Made Simple</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: #101d35;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #3995ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+/* HERO */
+
+.hero {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 75px 20px 85px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #3995ff;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #287de0;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+/* TOOLS */
+
+.tools-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 29px;
+    color: #101d35;
+}
+
+.section-heading p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.tool-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.tool-card {
+    display: block;
+    background: white;
+    padding: 27px;
+    border-radius: 13px;
+    text-decoration: none;
+    color: #172033;
+    border: 1px solid #e4e9f1;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    transition: 0.2s;
+}
+
+.tool-card:hover {
+    transform: translateY(-4px);
+    border-color: #287de0;
+}
+
+.tool-icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.tool-card h3 {
+    color: #123b72;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.tool-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.about h2 {
+    color: #101d35;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.about p {
+    color: #64748b;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101d35;
+    color: #cbd5e1;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer strong {
+    color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .tool-container {
+        grid-template-columns: 1fr;
+    }
+
+    .tools-section {
+        padding: 45px 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <nav>
+        <div class="logo">Biz<span>Pilot</span></div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#tools">Tools</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+    <h1>Run Your Business <span>Smarter.</span></h1>
+
+    <p>
+        Simple and powerful tools designed to help
+        business owners manage their work, save time
+        and grow with confidence.
+    </p>
+
+    <a href="#tools" class="hero-btn">Explore Our Tools</a>
+</section>
+
+<!-- TOOLS SECTION -->
+
+<section class="tools-section" id="tools">
+
+    <div class="section-heading">
+        <h2>Our Business Tools</h2>
+
+        <p>
+            Everything you need to manage your business
+            in one place.
+        </p>
+    </div>
+
+    <div class="tool-container">
+
+        <a href="tools/invoice.html" class="tool-card">
+            <div class="tool-icon">📄</div>
+            <h3>Invoice Maker</h3>
+            <p>
+                Create professional invoices
+                for your customers.
+            </p>
+        </a>
+
+        <a href="tools/receipt.html" class="tool-card">
+            <div class="tool-icon">🧾</div>
+            <h3>Receipt Maker</h3>
+            <p>
+                Generate professional receipts
+                for business payments.
+            </p>
+        </a>
+
+        <a href="tools/calculator.html" class="tool-card">
+            <div class="tool-icon">🧮</div>
+            <h3>Price Calculator</h3>
+            <p>
+                Calculate product costs,
+                selling prices and profits.
+            </p>
+        </a>
+
+        <a href="tools/expenses.html" class="tool-card">
+            <div class="tool-icon">📊</div>
+            <h3>Expense Tracker</h3>
+            <p>
+                Record and monitor your
+                business expenses.
+            </p>
+        </a>
+
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <div class="about-content">
+        <h2>About BizPilot</h2>
+
+        <p>
+            BizPilot is a business tools platform built
+            to make everyday business management easier.
+            Our goal is to help small businesses and
+            entrepreneurs work smarter through simple,
+            useful digital solutions.
+        </p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <strong>BizPilot</strong>
+
+    <p>Business Made Simple.</p>
+
+    <p>© 2026 BizPilot. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

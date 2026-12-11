@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started | DailyDish</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+  <!-- the form and page content must be here -->
+  
+  
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Get Started | DailyDish</title>
+
+    <link rel="stylesheet" href="getstarted.css">
+</head>
+
+<body>
+
+    <canvas id="ai-interface"></canvas>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            Daily<span>Dish</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+
+        <section class="welcome-section">
+
+            <div class="ai-circle">
+                <div class="outer-ring"></div>
+                <div class="middle-ring"></div>
+                <div class="inner-ring"></div>
+
+                <div class="ai-core">
+                    <span>DD</span>
+                </div>
+
+                <div class="orbit-dot dot-one"></div>
+                <div class="orbit-dot dot-two"></div>
+                <div class="orbit-dot dot-three"></div>
+            </div>
+
+            <p class="small-text">WELCOME TO THE FUTURE OF EATING</p>
+
+            <h1>
+                Your Journey to
+                <span>Better Eating</span>
+                Starts Here.
+            </h1>
+
+            <p class="welcome-description">
+                Discover delicious meals, explore different foods
+                and make smarter food choices with DailyDish.
+            </p>
+
+            <div class="features">
+                <span>✦ Discover Foods</span>
+                <span>✦ Eat Better</span>
+                <span>✦ Live Healthier</span>
+            </div>
+
+        </section>
+
+
+        <section class="signup-section">
+
+            <div class="signup-card">
+
+                <div class="card-heading">
+                    <span class="step-label">YOUR FIRST STEP</span>
+
+                    <h2>Create Your Account</h2>
+
+                    <p>
+                        Join DailyDish and begin your food discovery journey.
+                    </p>
+                </div>
+
+                <form id="signupForm">
+
+                    <div class="input-group">
+                        <label for="fullname">Full Name</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            minlength="8"
+                            required
+                        >
+                    </div>
+
+                    <label class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <span>
+                            I agree to the terms and conditions.
+                        </span>
+                    </label>
+
+                    <button type="submit" class="signup-btn">
+                        Create Account
+                        <span>→</span>
+                    </button>
+
+                    <p id="message" class="message"></p>
+
+                </form>
+
+                <div class="login-link">
+                    Already have an account?
+                    <a href="login.html">Login</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 DailyDish. All rights reserved.</p>
+        <p>Designed &amp; Developed by <strong>Rozytech</strong>.</p>
+    </footer>
+
+
+    <script>
+        // FUTURISTIC AI PARTICLE INTERFACE
+
+        const canvas = document.getElementById("ai-interface");
+        const ctx = canvas.getContext("2d");
+
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        resizeCanvas();
+
+        window.addEventListener("resize", resizeCanvas);
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.radius = Math.random() * 2 + 1;
+                this.speedX = (Math.random() - 0.5) * 0.6;
+                this.speedY = (Math.random() - 0.5) * 0.6;
+                this.color = Math.random() > 0.5
+                    ? "rgba(0, 230, 140,"
+                    : "rgba(255, 145, 45,";
+            }
+
+            move() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x < 0 || this.x > canvas.width) {
+                    this.speedX *= -1;
+                }
+
+                if (this.y < 0 || this.y > canvas.height) {
+                    this.speedY *= -1;
+                }
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = this.color + "0.9)";
+                ctx.shadowBlur = 12;
+                ctx.shadowColor = this.color + "0.8)";
+                ctx.fill();
+                ctx.shadowBlur = 0;
+            }
+        }
+
+        function createParticles() {
+            particles = [];
+
+            const amount = Math.min(
+                90,
+                Math.floor((canvas.width * canvas.height) / 12000)
+            );
+
+            for (let i = 0; i < amount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            particles.forEach((particle, index) => {
+                particle.move();
+                particle.draw();
+
+                for (let j = index + 1; j < particles.length; j++) {
+                    const other = particles[j];
+
+                    const dx = particle.x - other.x;
+                    const dy = particle.y - other.y;
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+
+                    if (distance < 120) {
+                        ctx.beginPath();
+                        ctx.moveTo(particle.x, particle.y);
+                        ctx.lineTo(other.x, other.y);
+
+                        ctx.strokeStyle =
+                            `rgba(0, 220, 130, ${1 - distance / 120})`;
+
+                        ctx.lineWidth = 0.5;
+                        ctx.stroke();
+                    }
+                }
+            });
+
+            requestAnimationFrame(animate);
+        }
+
+        createParticles();
+        animate();
+
+
+        // SIGNUP FORM VALIDATION
+
+        const signupForm = document.getElementById("signupForm");
+        const message = document.getElementById("message");
+
+        signupForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const fullname = document.getElementById("fullname").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                message.textContent = "Passwords do not match.";
+                message.style.color = "#ff684f";
+                return;
+            }
+
+            if (password.length < 8) {
+                message.textContent = "Password must contain at least 8 characters.";
+                message.style.color = "#ff684f";
+                return;
+            }
+
+            message.textContent =
+                "Welcome to DailyDish, " + fullname + "! Your form is ready.";
+
+            message.style.color = "#00df91";
+
+            signupForm.reset();
+        });
+    </script>
+
+</body>
+</html>

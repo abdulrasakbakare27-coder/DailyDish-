@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | DailyDish</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+
+    <header class="header">
+        <a href="index.html" class="logo">Daily<span>Dish</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="getstarted.html">Get Started</a>
+        </nav>
+    </header>
+
+
+    <main class="login-container">
+
+        <!-- ANIMATED DAILYDISH BRAND -->
+
+        <section class="brand-section">
+
+            <div class="brand-animation">
+
+                <div class="glow-ring ring-one"></div>
+                <div class="glow-ring ring-two"></div>
+                <div class="glow-ring ring-three"></div>
+
+                <div class="brand-letters">
+                    <span style="--i:0">D</span>
+                    <span style="--i:1">a</span>
+                    <span style="--i:2">i</span>
+                    <span style="--i:3">l</span>
+                    <span style="--i:4">y</span>
+                    <span class="word-space"></span>
+                    <span style="--i:5">D</span>
+                    <span style="--i:6">i</span>
+                    <span style="--i:7">s</span>
+                    <span style="--i:8">h</span>
+                </div>
+
+            </div>
+
+            <p class="brand-caption">YOUR FOOD. YOUR CHOICE. YOUR JOURNEY.</p>
+
+            <h1>Welcome <span>Back!</span></h1>
+
+            <p class="brand-description">
+                Your next delicious discovery is waiting.
+                Sign in and continue your journey with DailyDish.
+            </p>
+
+            <div class="brand-features">
+                <span>✦ Discover Meals</span>
+                <span>✦ Explore Foods</span>
+                <span>✦ Eat Better</span>
+            </div>
+
+        </section>
+
+
+        <!-- LOGIN FORM -->
+
+        <section class="form-section">
+
+            <div class="login-card">
+
+                <div class="form-heading">
+                    <span class="form-label">MEMBER ACCESS</span>
+
+                    <h2>Login to DailyDish</h2>
+
+                    <p>Enter your account details to continue.</p>
+                </div>
+
+
+                <form id="loginForm">
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                class="show-password"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+                    </div>
+
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="#" id="forgotPassword">Forgot password?</a>
+                    </div>
+
+
+                    <button type="submit" class="login-btn">
+                        Login to Account
+                        <span>→</span>
+                    </button>
+
+                    <p id="loginMessage" class="message"></p>
+
+                </form>
+
+
+                <div class="signup-link">
+                    Don't have an account?
+                    <a href="getstarted.html">Create Account</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 DailyDish. All rights reserved.</p>
+        <p>Designed &amp; Developed by <strong>Rozytech</strong>.</p>
+    </footer>
+
+
+    <script>
+
+        // CONTINUOUS PARTICLE ANIMATION
+
+        const canvas = document.getElementById("particles");
+        const ctx = canvas.getContext("2d");
+
+        let particles = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            createParticles();
+        }
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.radius = Math.random() * 2 + 1;
+                this.speedX = (Math.random() - 0.5) * 0.5;
+                this.speedY = (Math.random() - 0.5) * 0.5;
+
+                this.color = Math.random() > 0.5
+                    ? "0, 223, 145"
+                    : "255, 145, 55";
+            }
+
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x < 0 || this.x > canvas.width) {
+                    this.speedX *= -1;
+                }
+
+                if (this.y < 0 || this.y > canvas.height) {
+                    this.speedY *= -1;
+                }
+            }
+
+            draw() {
+                ctx.beginPath();
+
+                ctx.arc(
+                    this.x,
+                    this.y,
+                    this.radius,
+                    0,
+                    Math.PI * 2
+                );
+
+                ctx.fillStyle = `rgba(${this.color}, 0.9)`;
+                ctx.shadowBlur = 12;
+                ctx.shadowColor = `rgba(${this.color}, 0.8)`;
+
+                ctx.fill();
+
+                ctx.shadowBlur = 0;
+            }
+        }
+
+
+        function createParticles() {
+            particles = [];
+
+            const amount = Math.min(
+                75,
+                Math.floor(
+                    canvas.width * canvas.height / 14000
+                )
+            );
+
+            for (let i = 0; i < amount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+
+        function animateParticles() {
+            ctx.clearRect(
+                0,
+                0,
+                canvas.width,
+                canvas.height
+            );
+
+            particles.forEach((particle, index) => {
+
+                particle.update();
+                particle.draw();
+
+                for (let j = index + 1; j < particles.length; j++) {
+
+                    const other = particles[j];
+
+                    const dx = particle.x - other.x;
+                    const dy = particle.y - other.y;
+
+                    const distance = Math.sqrt(
+                        dx * dx + dy * dy
+                    );
+
+                    if (distance < 110) {
+
+                        ctx.beginPath();
+
+                        ctx.moveTo(particle.x, particle.y);
+                        ctx.lineTo(other.x, other.y);
+
+                        ctx.strokeStyle =
+                            `rgba(0, 223, 145, ${1 - distance / 110})`;
+
+                        ctx.lineWidth = 0.5;
+                        ctx.stroke();
+                    }
+                }
+            });
+
+            requestAnimationFrame(animateParticles);
+        }
+
+
+        window.addEventListener("resize", resizeCanvas);
+
+        resizeCanvas();
+        animateParticles();
+
+
+        // SHOW AND HIDE PASSWORD
+
+        const passwordInput = document.getElementById("password");
+        const togglePassword = document.getElementById("togglePassword");
+
+        togglePassword.addEventListener("click", function() {
+
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                togglePassword.textContent = "Hide";
+            } else {
+                passwordInput.type = "password";
+                togglePassword.textContent = "Show";
+            }
+
+        });
+
+
+        // LOGIN FORM
+
+        const loginForm = document.getElementById("loginForm");
+        const loginMessage = document.getElementById("loginMessage");
+
+        loginForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const email = document.getElementById("email").value.trim();
+            const password = passwordInput.value;
+
+            if (!email || !password) {
+                loginMessage.textContent =
+                    "Please complete all fields.";
+
+                loginMessage.style.color = "#ff765f";
+                return;
+            }
+
+            loginMessage.textContent =
+                "Login interface is ready. Backend authentication is not connected yet.";
+
+            loginMessage.style.color = "#00df91";
+
+        });
+
+
+        // FORGOT PASSWORD
+
+        document.getElementById("forgotPassword")
+            .addEventListener("click", function(event) {
+
+                event.preventDefault();
+
+                loginMessage.textContent =
+                    "Password recovery will be available after backend setup.";
+
+                loginMessage.style.color = "#ffad61";
+
+            });
+
+    </script>
+
+</body>
+</html>

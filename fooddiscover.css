@@ -1,0 +1,242 @@
+:root {
+    --green: #26734d;
+    --dark-green: #164b32;
+    --light-green: #eaf5ed;
+    --orange: #f2a23a;
+    --dark: #202b24;
+    --muted: #64736a;
+    --shadow: 0 12px 35px rgba(20, 65, 42, 0.10);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fbfdfb;
+    color: var(--dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+.discover-header {
+    padding: 20px 6%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: white;
+    box-shadow: 0 3px 18px rgba(0,0,0,0.04);
+}
+.logo { font-size: 30px; font-weight: 900; color: var(--dark-green); }
+.logo span, .discover-footer span { color: var(--orange); }
+.discover-header nav { display: flex; flex-wrap: wrap; gap: 20px; }
+.discover-header nav a {
+    color: var(--dark-green);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.discover-header nav a:hover { color: var(--orange); }
+
+/* HERO */
+.discover-hero {
+    padding: 80px 7%;
+    text-align: center;
+    background: linear-gradient(135deg, #edf8f0, #d9eee0);
+}
+.tagline {
+    color: var(--green);
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+.discover-hero h1 {
+    color: var(--dark-green);
+    font-size: clamp(36px, 7vw, 64px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+.discover-hero h1 span { color: var(--green); }
+.discover-hero p:last-child {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #526258;
+    font-size: 17px;
+}
+
+/* SECTION HEADING */
+.discover-categories { padding: 80px 6%; }
+.section-heading { text-align: center; margin-bottom: 45px; }
+.section-heading p:first-child {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+.section-heading h2 {
+    color: var(--dark-green);
+    font-size: clamp(27px, 4vw, 40px);
+    margin: 8px 0;
+}
+.section-heading p:last-child {
+    color: var(--muted);
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* CARDS */
+.discover-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+.discover-card {
+    position: relative;
+    padding: 30px 24px;
+    text-align: center;
+    background: var(--light-green);
+    border: 1px solid #cde9d7;
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+    transition: 0.4s ease;
+}
+.discover-card:hover {
+    transform: translateY(-10px);
+    background: #dff0e4;
+}
+.card-number {
+    position: absolute;
+    top: 18px;
+    left: 22px;
+    font-weight: 900;
+    color: var(--green);
+    opacity: 0.5;
+}
+.card-icon { margin-bottom: 18px; }
+.card-icon img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+.discover-card h3 {
+    color: var(--dark-green);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.discover-card p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.discover-card a {
+    color: var(--green);
+    font-weight: 800;
+    text-decoration: none;
+}
+.discover-card a:hover { color: var(--orange); }
+
+/* MISSION */
+.why-dailydish {
+    margin: 0 6% 65px;
+    padding: 60px 7%;
+    text-align: center;
+    border-radius: 30px;
+    background: var(--light-green);
+    box-shadow: var(--shadow);
+}
+.why-dailydish p:first-child {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+.why-dailydish h2 {
+    color: var(--dark-green);
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 10px 0 15px;
+}
+.why-dailydish p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #526258;
+}
+
+/* FOOTER */
+.discover-footer {
+    background: #153f2b;
+    color: white;
+    padding: 50px 6%;
+    text-align: center;
+}
+.discover-footer h2 { margin-bottom: 10px; }
+.discover-footer p { color: #d6e8dc; margin: 6px 0; }
+
+/* TABLET */
+@media (max-width: 950px) {
+    .discover-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .discover-header { justify-content: center; }
+}
+
+/* PHONE */
+@media (max-width: 600px) {
+    .discover-grid { grid-template-columns: 1fr; }
+    .discover-hero { padding: 60px 6%; }
+    .discover-categories { padding: 60px 5%; }
+    .why-dailydish { margin: 0 5% 40px; padding: 40px 22px; }
+}
+
+
+
+
+
+
+
+.card-number {
+    z-index: 2;
+}
+
+.discover-card {
+    padding-top: 55px;
+}
+
+
+
+.discover-categories {
+    background: var(--light-green) !important;
+}
+
+.discover-card {
+    background: white !important;
+    padding-top: 55px !important;
+}
+
+.discover-card:hover {
+    background: #f4faf6 !important;
+}
+
+.card-number {
+    z-index: 2;
+}
+
+
+
+
+
+
+.discover-categories {
+    background: #ffffff !important;
+}
+
+.discover-card {
+    background: #eaf5ed !important;
+    border: 1px solid #cde9d7 !important;
+}
+
+.discover-card:hover {
+    background: #dff0e4 !important;
+}

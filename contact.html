@@ -1,0 +1,1103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#07130f">
+
+    <meta name="description"
+        content="Contact DailyDish. Send us your questions, feedback and suggestions.">
+
+    <title>Contact Us | DailyDish</title>
+
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <!-- FUTURISTIC AI BACKGROUND -->
+
+    <canvas id="ai-interface" aria-hidden="true"></canvas>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <span>Daily</span>Dish
+        </a>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="index.html">Home</a>
+
+            <a href="fooddiscovery.html">Discover Foods</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html" class="active">Contact</a>
+
+        </nav>
+
+        <div class="header-buttons">
+
+            <a href="login.html" class="login-btn">Login</a>
+
+            <a href="getstarted.html" class="start-btn">
+                Get Started
+            </a>
+
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="contact-hero reveal">
+
+        <div class="hero-content">
+
+            <span class="ai-label">
+                ✦ DAILYDISH CONNECTION SYSTEM
+            </span>
+
+            <h1>
+                Let's Start a
+                <span>Conversation.</span>
+            </h1>
+
+            <p>
+                Have a question, suggestion or feedback?
+                We'd love to hear from you.
+                Connect with the DailyDish team today.
+            </p>
+
+            <div class="hero-status">
+
+                <span class="status-dot"></span>
+
+                We're ready to hear from you
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <main class="contact-section">
+
+        <div class="section-heading reveal">
+
+            <span class="section-tag">
+                GET IN TOUCH
+            </span>
+
+            <h2>Connect With DailyDish</h2>
+
+            <p>
+                Choose how you would like to reach us.
+                Your ideas and feedback matter.
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-info reveal">
+
+                <div class="info-heading">
+
+                    <span>01 / CONTACT DETAILS</span>
+
+                    <h2>We're Here to Help.</h2>
+
+                    <p>
+                        Reach out to us through any of the
+                        contact channels below.
+                    </p>
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="info-card">
+
+                    <div class="info-icon">☎</div>
+
+                    <div>
+
+                        <h3>Phone Number</h3>
+
+                        <a href="tel:09066954784">
+                            09066954784
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="info-card">
+
+                    <div class="info-icon">✉</div>
+
+                    <div>
+
+                        <h3>Email Address</h3>
+
+                        <a href="mailto:abdulrasakbakare27@gmail.com">
+                            abdulrasakbakare27@gmail.com
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT NOTE -->
+
+                <div class="contact-note">
+
+                    <span>✦</span>
+
+                    <p>
+                        Every message is an opportunity
+                        to make DailyDish better.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form-wrapper reveal">
+
+                <div class="form-heading">
+
+                    <span>02 / SEND A MESSAGE</span>
+
+                    <h2>Send Us a Message</h2>
+
+                    <p>
+                        Fill in the details below to get in touch.
+                    </p>
+
+                </div>
+
+
+                <form id="contact-form">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                maxlength="80"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                maxlength="254"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="What is your message about?"
+                            maxlength="120"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            maxlength="3000"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="send-btn">
+
+                        <span>Send Message</span>
+
+                        <span>➜</span>
+
+                    </button>
+
+                </form>
+
+
+                <!-- SUCCESS MESSAGE -->
+
+                <div class="success-message"
+                    id="success-message"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+
+                    <div class="success-icon">
+                        ✓
+                    </div>
+
+                    <h2>Thank You!</h2>
+
+                    <p id="thank-you-text"></p>
+
+                    <span>
+                        Thank you for connecting with DailyDish.
+                    </span>
+
+                    <button type="button" id="send-another">
+                        Send Another Message
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- CONTACT CTA -->
+
+    <section class="contact-cta reveal">
+
+        <span>✦ YOUR VOICE MATTERS</span>
+
+        <h2>
+            Let's Make DailyDish Better Together.
+        </h2>
+
+        <p>
+            Your feedback, questions and suggestions
+            help us improve the DailyDish experience.
+        </p>
+
+        <a href="fooddiscovery.html">
+            Explore DailyDish →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+
+            <div class="footer-brand">
+
+                <h2>DailyDish</h2>
+
+                <p>
+                    Discover better food choices.
+                    Build healthier eating habits.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="fooddiscovery.html">
+                    Discover Foods
+                </a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <a href="tel:09066954784">
+                    09066954784
+                </a>
+
+                <a href="mailto:abdulrasakbakare27@gmail.com">
+                    Email DailyDish
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 DailyDish. All rights reserved.
+            </p>
+
+            <p>
+                Designed &amp; Developed by
+                <strong>Rozytech</strong>.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCROLL BUTTONS -->
+
+    <button id="back-to-top"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+    <button id="back-to-bottom"
+        aria-label="Back to bottom">
+        ↓
+    </button>
+
+
+    <!-- JAVASCRIPT: ALL PAGE INTERACTIONS -->
+
+    <script>
+
+        // =====================================
+        // MOBILE NAVIGATION
+        // =====================================
+
+        const menuToggle =
+            document.getElementById("menu-toggle");
+
+        const navbar =
+            document.getElementById("navbar");
+
+
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen =
+                navbar.classList.toggle("show");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                String(isOpen)
+            );
+
+        });
+
+
+        navbar.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                navbar.classList.remove("show");
+
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+            });
+
+        });
+
+
+        // =====================================
+        // SCROLL REVEAL
+        // =====================================
+
+        const revealElements =
+            document.querySelectorAll(".reveal");
+
+
+        const revealObserver =
+            new IntersectionObserver((entries) => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("active");
+
+                        revealObserver.unobserve(entry.target);
+
+                    }
+
+                });
+
+            }, {
+                threshold: 0.12
+            });
+
+
+        revealElements.forEach(element => {
+
+            revealObserver.observe(element);
+
+        });
+
+
+        // =====================================
+        // CONTACT FORM
+        // =====================================
+
+        const contactForm =
+            document.getElementById("contact-form");
+
+        const successMessage =
+            document.getElementById("success-message");
+
+        const thankYouText =
+            document.getElementById("thank-you-text");
+
+        const sendAnother =
+            document.getElementById("send-another");
+
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+
+            if (!contactForm.checkValidity()) {
+
+                contactForm.reportValidity();
+
+                return;
+
+            }
+
+
+            const visitorName =
+                document.getElementById("name")
+                .value.trim();
+
+
+            if (!visitorName) {
+
+                document.getElementById("name").focus();
+
+                return;
+
+            }
+
+
+            // PERSONALIZED RESPONSE
+
+            thankYouText.textContent =
+                `Hello ${visitorName}, thank you for contacting DailyDish. We appreciate you taking the time to reach out to us!`;
+
+
+            contactForm.hidden = true;
+
+            successMessage.hidden = false;
+
+
+            successMessage.scrollIntoView({
+
+                behavior: "smooth",
+
+                block: "center"
+
+            });
+
+        });
+
+
+        // =====================================
+        // SEND ANOTHER MESSAGE
+        // =====================================
+
+        sendAnother.addEventListener("click", () => {
+
+            contactForm.reset();
+
+            successMessage.hidden = true;
+
+            contactForm.hidden = false;
+
+            contactForm.scrollIntoView({
+
+                behavior: "smooth",
+
+                block: "center"
+
+            });
+
+        });
+
+
+        // =====================================
+        // BACK TO TOP / BOTTOM
+        // =====================================
+
+        const backToTop =
+            document.getElementById("back-to-top");
+
+        const backToBottom =
+            document.getElementById("back-to-bottom");
+
+
+        backToTop.addEventListener("click", () => {
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        });
+
+
+        backToBottom.addEventListener("click", () => {
+
+            window.scrollTo({
+
+                top: document.documentElement.scrollHeight,
+
+                behavior: "smooth"
+
+            });
+
+        });
+
+
+        // =====================================
+        // FUTURISTIC AI INTERFACE
+        // =====================================
+
+        const canvas =
+            document.getElementById("ai-interface");
+
+        const ctx =
+            canvas.getContext("2d");
+
+
+        let width;
+        let height;
+
+        let nodes = [];
+
+        let angle = 0;
+
+        let animationFrame = null;
+
+        let isPageVisible = !document.hidden;
+
+
+        const reducedMotion =
+            window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+
+        // RESIZE CANVAS
+
+        function resizeAI() {
+
+            const ratio = Math.min(
+                window.devicePixelRatio || 1,
+                2
+            );
+
+            width = window.innerWidth;
+
+            height = window.innerHeight;
+
+
+            canvas.width = width * ratio;
+
+            canvas.height = height * ratio;
+
+
+            canvas.style.width = width + "px";
+
+            canvas.style.height = height + "px";
+
+
+            ctx.setTransform(
+                ratio,
+                0,
+                0,
+                ratio,
+                0,
+                0
+            );
+
+
+            createNodes();
+
+            drawStaticInterface();
+
+        }
+
+
+        // CREATE NETWORK NODES
+
+        function createNodes() {
+
+            nodes = [];
+
+
+            const total = Math.min(
+
+                65,
+
+                Math.max(
+                    25,
+                    Math.floor(width / 17)
+                )
+
+            );
+
+
+            for (let i = 0; i < total; i++) {
+
+                nodes.push({
+
+                    x: Math.random() * width,
+
+                    y: Math.random() * height,
+
+                    radius: Math.random() * 2 + 1,
+
+                    speedX:
+                        (Math.random() - 0.5) * 0.35,
+
+                    speedY:
+                        (Math.random() - 0.5) * 0.35
+
+                });
+
+            }
+
+        }
+
+
+        // DRAW INTERFACE RINGS
+
+        function drawRings() {
+
+            const centerX = width / 2;
+
+            const centerY = height / 2;
+
+
+            ctx.save();
+
+            ctx.translate(centerX, centerY);
+
+            ctx.rotate(angle);
+
+
+            for (let i = 0; i < 4; i++) {
+
+                ctx.beginPath();
+
+
+                ctx.ellipse(
+
+                    0,
+
+                    0,
+
+                    90 + i * 45,
+
+                    35 + i * 25,
+
+                    0,
+
+                    0,
+
+                    Math.PI * 2
+
+                );
+
+
+                ctx.strokeStyle =
+                    i % 2 === 0
+
+                    ? "rgba(32, 200, 120, 0.22)"
+
+                    : "rgba(255, 145, 45, 0.20)";
+
+
+                ctx.lineWidth = 1;
+
+                ctx.stroke();
+
+            }
+
+
+            // CENTRAL GLOW
+
+            const glow =
+                ctx.createRadialGradient(
+
+                    0, 0, 5,
+
+                    0, 0, 100
+
+                );
+
+
+            glow.addColorStop(
+                0,
+                "rgba(32, 200, 120, 0.13)"
+            );
+
+            glow.addColorStop(
+                1,
+                "rgba(32, 200, 120, 0)"
+            );
+
+
+            ctx.fillStyle = glow;
+
+            ctx.beginPath();
+
+            ctx.arc(
+                0,
+                0,
+                100,
+                0,
+                Math.PI * 2
+            );
+
+            ctx.fill();
+
+
+            ctx.restore();
+
+        }
+
+
+        // DRAW NETWORK
+
+        function drawNetwork() {
+
+            nodes.forEach((node, index) => {
+
+
+                // NODE MOVEMENT
+
+                if (!reducedMotion) {
+
+                    node.x += node.speedX;
+
+                    node.y += node.speedY;
+
+                }
+
+
+                if (node.x < 0 || node.x > width) {
+
+                    node.speedX *= -1;
+
+                }
+
+
+                if (node.y < 0 || node.y > height) {
+
+                    node.speedY *= -1;
+
+                }
+
+
+                // CONNECTION LINES
+
+                for (
+                    let j = index + 1;
+                    j < nodes.length;
+                    j++
+                ) {
+
+                    const other = nodes[j];
+
+                    const dx = node.x - other.x;
+
+                    const dy = node.y - other.y;
+
+                    const distance =
+                        Math.sqrt(dx * dx + dy * dy);
+
+
+                    if (distance < 145) {
+
+                        ctx.beginPath();
+
+                        ctx.moveTo(node.x, node.y);
+
+                        ctx.lineTo(other.x, other.y);
+
+
+                        const opacity =
+                            0.25 * (1 - distance / 145);
+
+
+                        ctx.strokeStyle =
+                            `rgba(32, 200, 120, ${opacity})`;
+
+
+                        ctx.lineWidth = 0.8;
+
+                        ctx.stroke();
+
+                    }
+
+                }
+
+
+                // GLOWING NODES
+
+                ctx.beginPath();
+
+                ctx.arc(
+
+                    node.x,
+
+                    node.y,
+
+                    node.radius,
+
+                    0,
+
+                    Math.PI * 2
+
+                );
+
+
+                ctx.fillStyle =
+                    index % 4 === 0
+
+                    ? "#ff963d"
+
+                    : "#20c878";
+
+
+                ctx.fill();
+
+            });
+
+        }
+
+
+        // MOVING DATA SIGNALS
+
+        function drawDataSignals() {
+
+            const position =
+                (angle * 35) % (width + height);
+
+
+            ctx.beginPath();
+
+            ctx.moveTo(
+                position - height,
+                0
+            );
+
+            ctx.lineTo(
+                position,
+                height
+            );
+
+
+            ctx.strokeStyle =
+                "rgba(255, 145, 45, 0.16)";
+
+
+            ctx.lineWidth = 1;
+
+            ctx.stroke();
+
+        }
+
+
+        // STATIC FRAME FOR REDUCED MOTION
+
+        function drawStaticInterface() {
+
+            if (!reducedMotion) return;
+
+            ctx.clearRect(0, 0, width, height);
+
+            drawRings();
+
+            drawNetwork();
+
+        }
+
+
+        // MAIN ANIMATION
+
+        function drawInterface() {
+
+            if (!isPageVisible) return;
+
+
+            ctx.clearRect(
+                0,
+                0,
+                width,
+                height
+            );
+
+
+            drawRings();
+
+            drawNetwork();
+
+            drawDataSignals();
+
+
+            if (!reducedMotion) {
+
+                angle += 0.002;
+
+                animationFrame =
+                    requestAnimationFrame(drawInterface);
+
+            }
+
+        }
+
+
+        // START ANIMATION
+
+        resizeAI();
+
+
+        if (!reducedMotion) {
+
+            drawInterface();
+
+        }
+
+
+        // HANDLE RESIZE
+
+        window.addEventListener("resize", () => {
+
+            resizeAI();
+
+            if (!reducedMotion && isPageVisible) {
+
+                cancelAnimationFrame(animationFrame);
+
+                drawInterface();
+
+            }
+
+        });
+
+
+        // SAVE PERFORMANCE WHEN PAGE IS HIDDEN
+
+        document.addEventListener(
+            "visibilitychange",
+            () => {
+
+                isPageVisible = !document.hidden;
+
+
+                if (!isPageVisible) {
+
+                    cancelAnimationFrame(animationFrame);
+
+                } else if (!reducedMotion) {
+
+                    cancelAnimationFrame(animationFrame);
+
+                    drawInterface();
+
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
